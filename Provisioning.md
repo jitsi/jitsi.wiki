@@ -6,7 +6,7 @@ Jitsi's provisioning module uses `http`. This means that, based on a few paramet
 Of course, in order for this to work, Jitsi would first need to find out where the provisioning web server is. This can happen either automatically, using discovery protocols like DHCP or mDNS (a.k.a. Bonjour), or by manually entering a provisioning URI in Jitsi's configuration form.
 
 
-![Jitsi's Configuration Form](https://jitsi.org/wiki/pub/provisioning/provisioning_manual.png)
+![Jitsi's Configuration Form](https://desktop.jitsi.org/wiki/pub/provisioning/provisioning_manual.png)
 
 # Provisioning URI and parameters
 
