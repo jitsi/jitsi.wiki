@@ -1,1 +1,1 @@
-Welcome to the Jitsi wiki! This will be the new place for documentation that will gradually be migrated from the existing website. Having it here on Github will hopefully make it somewhat more complete and easier for others to contribute.
+Welcome to the **Jitsi** wiki! This will be the new place for documentation that will gradually be migrated from the existing website. Having it here on Github will hopefully make it somewhat more complete and easier for others to contribute.
